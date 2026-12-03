@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=1400&color=3FB950&center=true&vCenter=true&width=560&lines=%24+whoami;yhbae+%E2%80%94+Digital+Forensics+Researcher;Mobile+%C2%B7+AI+%C2%B7+DFIR" alt="whoami"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=1400&color=3FB950&center=true&vCenter=true&width=560&lines=%24+whoami;Younghye+%E2%80%94+Digital+Forensics+Researcher;Mobile+%C2%B7+AI+%C2%B7+DFIR" alt="whoami"/>
 
 <sub><b>MOBILE FORENSICS</b> &nbsp;/&nbsp; <b>AI FORENSICS</b> &nbsp;/&nbsp; <b>DFIR</b></sub>
 
@@ -11,7 +11,8 @@
 ### About
 
 ```yaml
-handle : yhbae
+name   : Younghye
+handle : lunemois
 role   : Digital Forensics Researcher
 focus  :
   - Mobile Forensics

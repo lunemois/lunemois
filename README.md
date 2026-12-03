@@ -23,7 +23,8 @@ Cellebrite 도구와 모바일 포렌식 업무 전반에 대한 기술 지원 �
 > Perplexity 데스크톱 앱이 로컬에 남기는 아티팩트를 분석하고, 이를 통해 앱 사용 행위를 어디까지 재구성할 수 있는지 연구합니다.<br>
 > <sub>Examining the artifacts stored locally by the Perplexity desktop app and what they reveal about application activity.</sub>
 
-> **AI 코딩 에이전트 포렌식** <sub>AI Coding Agent Forensics</sub>
+> **Windows 환경에서 Codex CLI 버전별 아티팩트 분석과 로컬 sLLM 기반 행위 재구성 프레임워크**<br>
+> <sub>Version-Specific Artifact Analysis of Codex CLI on Windows and a Local sLLM-Based Behavior Reconstruction Framework</sub>
 >
 > 가상 샌드박스에서 AI 코딩 에이전트의 도구 호출과 실제 파일·프로세스 실행 흔적을 연계하고, 로컬 sLLM을 활용해 증거 기반 실행 경로와 타임라인을 재구성하는 프레임워크를 연구합니다.<br>
 > <sub>A framework that correlates an AI coding agent's tool calls with actual file and process execution traces in a virtual sandbox, and uses a local sLLM to reconstruct evidence-based execution paths and timelines.</sub>

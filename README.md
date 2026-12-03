@@ -60,7 +60,7 @@ Cellebrite 도구와 모바일 포렌식 업무 전반에 대한 기술 지원 �
 
 | 분야 | 도구 |
 |:--|:--|
-| **PC** | ![EnCase](https://img.shields.io/badge/EnCase-161b22?style=flat-square) ![FTK Imager](https://img.shields.io/badge/FTK_Imager-161b22?style=flat-square) ![Cellebrite Digital Collector](https://img.shields.io/badge/Cellebrite_Digital_Collector-161b22?style=flat-square) ![DPAS Pro](https://img.shields.io/badge/DPAS_Pro-161b22?style=flat-square) |
+| **PC** | ![EnCase](https://img.shields.io/badge/EnCase-161b22?style=flat-square) ![FTK Imager](https://img.shields.io/badge/FTK_Imager-161b22?style=flat-square) ![Autopsy](https://img.shields.io/badge/Autopsy-161b22?style=flat-square) ![Cellebrite Digital Collector](https://img.shields.io/badge/Cellebrite_Digital_Collector-161b22?style=flat-square) ![DPAS Pro](https://img.shields.io/badge/DPAS_Pro-161b22?style=flat-square) |
 | **모바일** | ![Cellebrite Inseyets UFED](https://img.shields.io/badge/Cellebrite_Inseyets_UFED-238636?style=flat-square) ![Cellebrite PA](https://img.shields.io/badge/Cellebrite_PA-238636?style=flat-square) ![Cellebrite Genesis](https://img.shields.io/badge/Cellebrite_Genesis-238636?style=flat-square) |
 | **네트워크** | ![Wireshark](https://img.shields.io/badge/Wireshark-161b22?style=flat-square&logo=wireshark&logoColor=3fb950) |
 | **시스템** | ![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=3fb950) |

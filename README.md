@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="$ whoami — Younghye, 디지털 포렌식 연구자"/>
+<img src="./assets/banner.svg" width="100%" alt="$ whoami — Younghye"/>
 
 </div>
 

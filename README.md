@@ -18,10 +18,11 @@ Cellebrite 도구와 모바일 포렌식 업무 전반에 대한 기술 지원 �
 
 ## Research & Projects
 
-> **Perplexity 데스크톱 포렌식** <sub>Perplexity Desktop Forensics</sub>
+> **Windows 환경에서의 Perplexity 프로그램 아티팩트 분석**<br>
+> <sub>Artifact Analysis of the Perplexity Desktop Application on Windows</sub>
 >
-> Perplexity 데스크톱 앱이 로컬에 남기는 아티팩트를 분석하고, 이를 통해 앱 사용 행위를 어디까지 재구성할 수 있는지 연구합니다.<br>
-> <sub>Examining the artifacts stored locally by the Perplexity desktop app and what they reveal about application activity.</sub>
+> Windows 환경에서 Perplexity 프로그램이 로컬에 남기는 아티팩트를 분석하고, 이를 통해 프로그램 사용 행위를 어디까지 재구성할 수 있는지 연구합니다.<br>
+> <sub>Analyzing the artifacts the Perplexity desktop application leaves on Windows and how far they can reconstruct its usage.</sub>
 
 > **Windows 환경에서 Codex CLI 버전별 아티팩트 분석과 로컬 sLLM 기반 행위 재구성 프레임워크**<br>
 > <sub>Version-Specific Artifact Analysis of Codex CLI on Windows and a Local sLLM-Based Behavior Reconstruction Framework</sub>

@@ -21,7 +21,7 @@
     <text x="32" y="84" class="l l1"><tspan class="p">$</tspan><tspan class="w"> whoami</tspan></text>
     <text x="32" y="116" class="l l2"><tspan class="w" font-weight="700">Younghye</tspan></text>
     <text x="32" y="160" class="l l3"><tspan class="p">$</tspan><tspan class="w"> cat focus.txt</tspan></text>
-    <text x="32" y="192" class="l l4 a">Mobile Forensics  /  Windows Forensics  /  LLM</text>
+    <text x="32" y="192" class="l l4 a">Mobile Forensics  /  Windows Forensics  /  LLM Forensics</text>
     <text x="32" y="226" class="l l5"><tspan class="p">$</tspan></text>
   </g>
   <rect x="50" y="211" width="11" height="19" fill="#3fb950" class="c"/>

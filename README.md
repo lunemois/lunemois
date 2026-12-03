@@ -9,20 +9,20 @@
 ## About
 
 모바일 앱과 AI 도구가 남기는 디지털 흔적을 연구합니다.
-그 흔적이 **애플리케이션이 어떻게 사용되었는지** 수사관에게 무엇을 알려줄 수 있는지에 관심이 있습니다.
+그 흔적이 **프로그램이 어떻게 사용되었는지** 수사관에게 무엇을 알려줄 수 있는지에 관심이 있습니다.
 Cellebrite 도구와 모바일 포렌식 업무 전반에 대한 기술 지원 경험이 있습니다.
 
-<sub>I study the digital traces left by mobile apps and AI tools, and what those traces can tell investigators about how an application was used. My experience includes technical support for Cellebrite tools and mobile forensic workflows.</sub>
+<sub>I study the digital traces left by mobile apps and AI tools, and what those traces can tell investigators about how a program was used. My experience includes technical support for Cellebrite tools and mobile forensic workflows.</sub>
 
 <br>
 
 ## Research & Projects
 
 > **Windows 환경에서의 Perplexity 프로그램 아티팩트 분석**<br>
-> <sub>Artifact Analysis of the Perplexity Desktop Application on Windows</sub>
+> <sub>Artifact Analysis of the Perplexity Program on Windows</sub>
 >
 > Windows 환경에서 Perplexity 프로그램이 로컬에 남기는 아티팩트를 분석하고, 이를 통해 프로그램 사용 행위를 어디까지 재구성할 수 있는지 연구합니다.<br>
-> <sub>Analyzing the artifacts the Perplexity desktop application leaves on Windows and how far they can reconstruct its usage.</sub>
+> <sub>Analyzing the artifacts the Perplexity program leaves on Windows and how far they can reconstruct its usage.</sub>
 
 > **Windows 환경에서 Codex CLI 버전별 아티팩트 분석과 로컬 sLLM 기반 행위 재구성 프레임워크**<br>
 > <sub>Version-Specific Artifact Analysis of Codex CLI on Windows and a Local sLLM-Based Behavior Reconstruction Framework</sub>

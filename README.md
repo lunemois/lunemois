@@ -25,8 +25,8 @@ Cellebrite 도구와 모바일 포렌식 업무 전반에 대한 기술 지원 �
 
 > **AI 코딩 에이전트 포렌식** <sub>AI Coding Agent Forensics</sub>
 >
-> AI 코딩 에이전트가 개발 과정에서 남기는 흔적을 분석하고, 이를 바탕으로 에이전트의 활동을 재구성하는 방법을 연구합니다.<br>
-> <sub>Studying the traces AI coding agents leave during software development and how they help reconstruct agent activity.</sub>
+> 가상 샌드박스에서 AI 코딩 에이전트의 도구 호출과 실제 파일·프로세스 실행 흔적을 연계하고, 로컬 sLLM을 활용해 증거 기반 실행 경로와 타임라인을 재구성하는 프레임워크를 연구합니다.<br>
+> <sub>A framework that correlates an AI coding agent's tool calls with actual file and process execution traces in a virtual sandbox, and uses a local sLLM to reconstruct evidence-based execution paths and timelines.</sub>
 
 <!-- 발표·게재된 연구는 정식 제목, 발표처, 연도, 공개 링크를 추가하세요. -->
 

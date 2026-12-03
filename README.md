@@ -6,7 +6,7 @@
 
 <br>
 
-## 🔎 소개 <sub><sub>About</sub></sub>
+## About
 
 모바일 앱과 AI 도구가 남기는 디지털 흔적을 연구합니다.
 그 흔적이 **애플리케이션이 어떻게 사용되었는지** 수사관에게 무엇을 알려줄 수 있는지에 관심이 있습니다.
@@ -16,7 +16,7 @@ Cellebrite 도구와 모바일 포렌식 업무 전반에 대한 기술 지원 �
 
 <br>
 
-## 🧪 연구 · 프로젝트 <sub><sub>Research & Projects</sub></sub>
+## Research & Projects
 
 > **Perplexity 데스크톱 포렌식** <sub>Perplexity Desktop Forensics</sub>
 >
@@ -32,7 +32,7 @@ Cellebrite 도구와 모바일 포렌식 업무 전반에 대한 기술 지원 �
 
 <br>
 
-## 💼 경력 <sub><sub>Experience</sub></sub>
+## Experience
 
 **Cellebrite 도구 기술 지원** <sub>Technical Support for Cellebrite Tools</sub>
 
@@ -41,7 +41,7 @@ Cellebrite 도구와 모바일 포렌식 업무 전반에 대한 기술 지원 �
 
 <br>
 
-## 🏅 수상 <sub><sub>Awards</sub></sub>
+## Awards
 
 | 수상 | 대회 |
 |:--|:--|
@@ -51,7 +51,7 @@ Cellebrite 도구와 모바일 포렌식 업무 전반에 대한 기술 지원 �
 
 <br>
 
-## 📜 자격증 <sub><sub>Certifications</sub></sub>
+## Certifications
 
 | 자격증 | 발급 기관 |
 |:--|:--|
@@ -63,7 +63,7 @@ Cellebrite 도구와 모바일 포렌식 업무 전반에 대한 기술 지원 �
 
 <br>
 
-## 🛠 도구 <sub><sub>Toolkit</sub></sub>
+## Toolkit
 
 | 분야 | 도구 |
 |:--|:--|
@@ -76,7 +76,7 @@ Cellebrite 도구와 모바일 포렌식 업무 전반에 대한 기술 지원 �
 <!-- 연락처를 공개하려면 아래 주석을 해제하고 값을 바꾸세요.
 <br>
 
-## 📫 연락처 <sub><sub>Contact</sub></sub>
+## Contact
 
 [Email](mailto:YOUR_PUBLIC_EMAIL) · [LinkedIn](https://www.linkedin.com/in/YOUR_PROFILE/)
 -->

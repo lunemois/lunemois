@@ -43,11 +43,11 @@ Cellebrite 도구와 모바일 포렌식 업무 전반에 대한 기술 지원 �
 
 ## 🏅 수상 <sub><sub>Awards</sub></sub>
 
-| 수상 | 주관 |
+| 수상 | 대회 |
 |:--|:--|
-| **경찰청장상** <sub>Commissioner General's Award</sub> | 한국디지털포렌식학회 <sub>KDFS</sub> |
+| **우수논문상 (경찰청장상)** <sub>Excellent Paper Award (KNPA Commissioner General)</sub> | 한국디지털포렌식학회 하계학술대회 <sub>KDFS Summer Conference</sub> |
 
-<!-- 대회명과 수상 연도를 확인해서 추가하세요. -->
+<!-- 수상 연도를 추가하세요. -->
 
 <br>
 

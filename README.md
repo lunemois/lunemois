@@ -32,15 +32,6 @@ Cellebrite 도구와 모바일 포렌식 업무 전반에 대한 기술 지원 �
 
 <br>
 
-## Experience
-
-**Cellebrite 도구 기술 지원** <sub>Technical Support for Cellebrite Tools</sub>
-
-- Cellebrite 도구 관련 문제를 해결하고 모바일 포렌식 업무를 지원<br><sub>Troubleshot Cellebrite tool issues and supported mobile forensic workflows</sub>
-- Cellebrite 측과 기술 지원 케이스를 조율해 해결까지 진행<br><sub>Coordinated a support case with Cellebrite through to resolution</sub>
-
-<br>
-
 ## Awards
 
 | 수상 | 대회 |
